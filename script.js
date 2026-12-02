@@ -1,6 +1,6 @@
 // ====== UBAH BAGIAN INI ======
 const CONFIG = {
-  nama: "Nama Dia",
+  nama: "Acaa",
   subjudul: "Selamat Ulang Tahun Yang ke-20 sayangg",
   foto: [
     "images/foto1.jpg.jpeg",
